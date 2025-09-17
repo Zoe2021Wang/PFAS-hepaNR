@@ -1,0 +1,54 @@
+{
+  "target": "PPARa",
+  "substance": "PFAS_like",
+  "descriptor": "mordred",
+  "model": "SVM",
+  "folds": {
+    "fold_0": {
+      "best_params": {
+        "C": 1,
+        "gamma": 0.01,
+        "kernel": "rbf"
+      },
+      "best_score": 0.9926901306141469,
+      "fold": 0
+    },
+    "fold_1": {
+      "best_params": {
+        "C": 10,
+        "gamma": 0.001,
+        "kernel": "rbf"
+      },
+      "best_score": 0.9912544714444307,
+      "fold": 1
+    },
+    "fold_2": {
+      "best_params": {
+        "C": 1,
+        "gamma": 0.01,
+        "kernel": "rbf"
+      },
+      "best_score": 0.9924461713471212,
+      "fold": 2
+    },
+    "fold_3": {
+      "best_params": {
+        "C": 1,
+        "gamma": 0.01,
+        "kernel": "rbf"
+      },
+      "best_score": 0.9938845716321971,
+      "fold": 3
+    },
+    "fold_4": {
+      "best_params": {
+        "C": 1,
+        "gamma": 0.01,
+        "kernel": "rbf"
+      },
+      "best_score": 0.9905876951331496,
+      "fold": 4
+    }
+  },
+  "timestamp": "2025-08-25 01:11:17"
+}

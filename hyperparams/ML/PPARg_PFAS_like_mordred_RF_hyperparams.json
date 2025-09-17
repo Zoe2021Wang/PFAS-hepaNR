@@ -1,0 +1,49 @@
+{
+  "target": "PPARg",
+  "substance": "PFAS_like",
+  "descriptor": "mordred",
+  "model": "RF",
+  "folds": {
+    "fold_0": {
+      "best_params": {
+        "max_depth": 33,
+        "n_estimators": 5000
+      },
+      "best_score": 0.977465483234714,
+      "fold": 0
+    },
+    "fold_1": {
+      "best_params": {
+        "max_depth": 33,
+        "n_estimators": 1000
+      },
+      "best_score": 0.9758547008547008,
+      "fold": 1
+    },
+    "fold_2": {
+      "best_params": {
+        "max_depth": 33,
+        "n_estimators": 5000
+      },
+      "best_score": 0.9775641025641025,
+      "fold": 2
+    },
+    "fold_3": {
+      "best_params": {
+        "max_depth": 33,
+        "n_estimators": 1000
+      },
+      "best_score": 0.9695235063540808,
+      "fold": 3
+    },
+    "fold_4": {
+      "best_params": {
+        "max_depth": 33,
+        "n_estimators": 1000
+      },
+      "best_score": 0.9770056758128813,
+      "fold": 4
+    }
+  },
+  "timestamp": "2025-08-26 02:54:39"
+}

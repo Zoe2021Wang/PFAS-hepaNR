@@ -1,0 +1,32 @@
+[
+  {
+    "batch_size": 16,
+    "dropout": 0.3,
+    "l2": 0.005916842800077862,
+    "learning_rate": 0.005
+  },
+  {
+    "batch_size": 64,
+    "dropout": 0.2,
+    "l2": 0.009913650751618425,
+    "learning_rate": 0.005
+  },
+  {
+    "batch_size": 32,
+    "dropout": 0.3,
+    "l2": 0.009941075342726457,
+    "learning_rate": 0.005
+  },
+  {
+    "batch_size": 16,
+    "dropout": 0.1,
+    "l2": 0.007019423460451805,
+    "learning_rate": 0.001
+  },
+  {
+    "batch_size": 32,
+    "dropout": 0.1,
+    "l2": 0.006973301444259157,
+    "learning_rate": 0.005
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "batch_size": 0,
+    "dp": 1,
+    "l2": 0.00848855695777834,
+    "learning_rate": 0,
+    "num_neurons": 1
+  },
+  {
+    "batch_size": 1,
+    "dp": 4,
+    "l2": 0.005320881961919222,
+    "learning_rate": 0,
+    "num_neurons": 1
+  },
+  {
+    "batch_size": 1,
+    "dp": 1,
+    "l2": 0.006300967868534394,
+    "learning_rate": 0,
+    "num_neurons": 2
+  },
+  {
+    "batch_size": 0,
+    "dp": 2,
+    "l2": 0.008706045022599288,
+    "learning_rate": 0,
+    "num_neurons": 0
+  },
+  {
+    "batch_size": 0,
+    "dp": 3,
+    "l2": 0.009789695619688309,
+    "learning_rate": 0,
+    "num_neurons": 2
+  }
+]

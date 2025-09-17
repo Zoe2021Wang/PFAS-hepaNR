@@ -1,0 +1,49 @@
+{
+  "target": "Nrf2",
+  "substance": "PFAS_like",
+  "descriptor": "mordred",
+  "model": "LR",
+  "folds": {
+    "fold_0": {
+      "best_params": {
+        "max_iter": 100,
+        "penalty": "l2"
+      },
+      "best_score": 0.7766194477791115,
+      "fold": 0
+    },
+    "fold_1": {
+      "best_params": {
+        "max_iter": 100,
+        "penalty": "l2"
+      },
+      "best_score": 0.7797695078031213,
+      "fold": 1
+    },
+    "fold_2": {
+      "best_params": {
+        "max_iter": 100,
+        "penalty": "l2"
+      },
+      "best_score": 0.7999567827130851,
+      "fold": 2
+    },
+    "fold_3": {
+      "best_params": {
+        "max_iter": 100,
+        "penalty": "l2"
+      },
+      "best_score": 0.7789867947178871,
+      "fold": 3
+    },
+    "fold_4": {
+      "best_params": {
+        "max_iter": 100,
+        "penalty": "l2"
+      },
+      "best_score": 0.7788185862580327,
+      "fold": 4
+    }
+  },
+  "timestamp": "2025-08-26 13:36:24"
+}

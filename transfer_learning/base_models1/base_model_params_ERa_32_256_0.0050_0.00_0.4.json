@@ -1,0 +1,7 @@
+{
+  "batch_size": 256,
+  "dp": 0.4,
+  "l2": 0.00461783517191071,
+  "learning_rate": 0.005,
+  "num_neurons": 32
+}

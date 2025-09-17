@@ -1,0 +1,49 @@
+{
+  "target": "PXR",
+  "substance": "Total_chemical",
+  "descriptor": "mordred",
+  "model": "LR",
+  "folds": {
+    "fold_0": {
+      "best_params": {
+        "max_iter": 500,
+        "penalty": "l2"
+      },
+      "best_score": 0.8108765591956579,
+      "fold": 0
+    },
+    "fold_1": {
+      "best_params": {
+        "max_iter": 500,
+        "penalty": "l2"
+      },
+      "best_score": 0.8021822951831421,
+      "fold": 1
+    },
+    "fold_2": {
+      "best_params": {
+        "max_iter": 500,
+        "penalty": "l2"
+      },
+      "best_score": 0.8064713240949034,
+      "fold": 2
+    },
+    "fold_3": {
+      "best_params": {
+        "max_iter": 500,
+        "penalty": "l2"
+      },
+      "best_score": 0.810125041315571,
+      "fold": 3
+    },
+    "fold_4": {
+      "best_params": {
+        "max_iter": 500,
+        "penalty": "l2"
+      },
+      "best_score": 0.808084578334862,
+      "fold": 4
+    }
+  },
+  "timestamp": "2025-08-26 13:35:17"
+}

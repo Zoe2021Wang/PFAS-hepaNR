@@ -1,0 +1,49 @@
+{
+  "target": "ERa",
+  "substance": "Total_chemical",
+  "descriptor": "mordred",
+  "model": "XGB",
+  "folds": {
+    "fold_0": {
+      "best_params": {
+        "max_depth": 12,
+        "n_estimators": 1000
+      },
+      "best_score": 0.9808065230072552,
+      "fold": 0
+    },
+    "fold_1": {
+      "best_params": {
+        "max_depth": 12,
+        "n_estimators": 1000
+      },
+      "best_score": 0.9780800409695262,
+      "fold": 1
+    },
+    "fold_2": {
+      "best_params": {
+        "max_depth": 12,
+        "n_estimators": 1000
+      },
+      "best_score": 0.9808466324821963,
+      "fold": 2
+    },
+    "fold_3": {
+      "best_params": {
+        "max_depth": 8,
+        "n_estimators": 1000
+      },
+      "best_score": 0.9786364775529142,
+      "fold": 3
+    },
+    "fold_4": {
+      "best_params": {
+        "max_depth": 12,
+        "n_estimators": 1000
+      },
+      "best_score": 0.9797149901765042,
+      "fold": 4
+    }
+  },
+  "timestamp": "2025-08-25 11:13:03"
+}

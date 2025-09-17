@@ -1,0 +1,49 @@
+{
+  "target": "PXR",
+  "substance": "PFAS",
+  "descriptor": "mordred",
+  "model": "LR",
+  "folds": {
+    "fold_0": {
+      "best_params": {
+        "max_iter": 100,
+        "penalty": "l2"
+      },
+      "best_score": 0.9534266666666668,
+      "fold": 0
+    },
+    "fold_1": {
+      "best_params": {
+        "max_iter": 100,
+        "penalty": "l2"
+      },
+      "best_score": 0.9251866666666666,
+      "fold": 1
+    },
+    "fold_2": {
+      "best_params": {
+        "max_iter": 100,
+        "penalty": "l2"
+      },
+      "best_score": 0.9242800000000001,
+      "fold": 2
+    },
+    "fold_3": {
+      "best_params": {
+        "max_iter": 100,
+        "penalty": "l2"
+      },
+      "best_score": 0.9298266666666667,
+      "fold": 3
+    },
+    "fold_4": {
+      "best_params": {
+        "max_iter": 100,
+        "penalty": "l2"
+      },
+      "best_score": 0.9659066666666666,
+      "fold": 4
+    }
+  },
+  "timestamp": "2025-08-26 13:36:42"
+}
